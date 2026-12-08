@@ -94,14 +94,6 @@ Model   Open core · MIT licensed · self-hostable
 
 ---
 
-## `> certifications`
-
-- `[active]` eLearnSecurity Certified Junior Penetration Tester (eJPT)
-- `[in progress]` Salesforce Administrator
-- `[in progress]` Salesforce Platform Developer I
-
----
-
 ## `> connect`
 
 ```text
